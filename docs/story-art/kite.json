@@ -1,0 +1,16 @@
+{
+  "id": "kite",
+  "generatedDateJST": "2026-11-29",
+  "tool": "image_gen",
+  "style": "Original bold gouache with loose crayon edges; spring mint, apricot and sky blue; no named artist imitation",
+  "characters": "Gray koala mint vest; girl black bob apricot pinafore; boy brown curls blue overalls",
+  "scenes": "exec-612832b8-19ac-4af5-bab0-e3593cafa209.png",
+  "outcomes": "exec-8e614a4d-f051-4abe-bbce-587dc09fcce0.png",
+  "flipbook": "exec-380fb516-f749-4b34-bda4-60e627e6dbc9.png",
+  "treasure": "exec-47507be9-3389-4289-975c-6056db317526.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 frame / paper / glue / reel / tail / tape; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/kite.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: kite",
+  "prompts": "docs/story-art/kite-prompts.json"
+}

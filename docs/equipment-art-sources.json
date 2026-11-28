@@ -152,5 +152,13 @@
     "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 needles / yarn / hook / pompom / markers / pattern; flipbook first five row-major frames, sixth spare",
     "style": "Original soft watercolor washes and playful charcoal contours; winter lavender, coral and warm cream; no named artist imitation",
     "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images knit"
+  },
+  "kite": {
+    "icons": "exec-da5d69f0-d001-4626-b1f1-60485f8cbc33.png",
+    "outcomes": "exec-8e614a4d-f051-4abe-bbce-587dc09fcce0.png",
+    "tool": "image_gen",
+    "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 frame / paper / glue / reel / tail / tape; flipbook first five row-major frames, sixth spare",
+    "style": "Original bold gouache with loose crayon edges; spring mint, apricot and sky blue; no named artist imitation",
+    "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images kite"
   }
 }
