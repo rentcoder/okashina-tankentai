@@ -160,5 +160,13 @@
     "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 frame / paper / glue / reel / tail / tape; flipbook first five row-major frames, sixth spare",
     "style": "Original bold gouache with loose crayon edges; spring mint, apricot and sky blue; no named artist imitation",
     "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images kite"
+  },
+  "jelly": {
+    "icons": "exec-acfcd4a5-fde9-4e53-a5d3-c2c1480ddeaa.png",
+    "outcomes": "exec-cff57ce8-7802-4af1-99de-4d0f6bb8076a.png",
+    "tool": "image_gen",
+    "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 agar / mold / scale / spatula / cutter / tray; flipbook first five row-major frames, sixth spare",
+    "style": "Original cheerful pastel gouache with rounded ink outlines; summer grape purple, lemon yellow and aqua; no named artist imitation",
+    "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images jelly"
   }
 }

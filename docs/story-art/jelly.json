@@ -1,0 +1,16 @@
+{
+  "id": "jelly",
+  "generatedDateJST": "2026-11-30",
+  "tool": "image_gen",
+  "style": "Original cheerful pastel gouache with rounded ink outlines; summer grape purple, lemon yellow and aqua; no named artist imitation",
+  "characters": "Lavender hippo chef white hat yellow neckerchief; girl black bob aqua dress; boy brown curls lemon T-shirt",
+  "scenes": "exec-0eaf615c-aca2-4306-ab0a-28a6dbe52faf.png",
+  "outcomes": "exec-cff57ce8-7802-4af1-99de-4d0f6bb8076a.png",
+  "flipbook": "exec-cd895bac-5068-4827-818c-4f6526312881.png",
+  "treasure": "exec-97e2faaf-0ea7-4fbc-b627-55d80b5317dd.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 agar / mold / scale / spatula / cutter / tray; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/jelly.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: jelly",
+  "prompts": "docs/story-art/jelly-prompts.json"
+}

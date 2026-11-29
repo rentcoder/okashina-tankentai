@@ -207,5 +207,14 @@
     "cloudflareVersion": "adc38120-337c-4051-b6d2-6b4b7ae1a2ed",
     "publishedAt": "2026-11-28T23:48:26.159130+00:00",
     "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 23 adventures/144 current and legacy tools; GitHub CI passed"
+  },
+  {
+    "dateJST": "2026-11-30",
+    "id": "jelly",
+    "title": "カバのぷるぷるおやつ研究所",
+    "treasure": "おどるカバゼリー",
+    "distribution": "family-unseen-stock",
+    "status": "validated",
+    "validation": "npm test: 30 passed; npm run build; mobile 24 menus/144 tool outcomes; 24 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved"
   }
 ]
