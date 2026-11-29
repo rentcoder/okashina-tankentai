@@ -214,7 +214,11 @@
     "title": "カバのぷるぷるおやつ研究所",
     "treasure": "おどるカバゼリー",
     "distribution": "family-unseen-stock",
-    "status": "validated",
-    "validation": "npm test: 30 passed; npm run build; mobile 24 menus/144 tool outcomes; 24 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved"
+    "status": "published",
+    "validation": "npm test: 30 passed; npm run build; mobile 24 menus/144 tool outcomes; 24 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved",
+    "codeCommit": "f652521599cca76190273285bff0becf6a4f5a78",
+    "cloudflareVersion": "4739b9e3-41c4-4536-9319-982a16c8c974",
+    "publishedAt": "2026-11-29T23:21:33.786514+00:00",
+    "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 24 adventures/150 current and legacy tools; GitHub CI passed"
   }
 ]
