@@ -227,7 +227,11 @@
     "title": "ビーバーのくすぐったいボウリング",
     "treasure": "わらうボウリングピン",
     "distribution": "family-unseen-stock",
-    "status": "validated",
-    "validation": "npm test: 30 passed; npm run build; mobile 25 menus/150 tool outcomes; 25 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved"
+    "status": "published",
+    "validation": "npm test: 30 passed; npm run build; mobile 25 menus/150 tool outcomes; 25 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved",
+    "codeCommit": "7310af33a59e830b32c23dd32567c350e51d0846",
+    "cloudflareVersion": "2886714f-f516-4990-92fd-855981d2a05e",
+    "publishedAt": "2026-11-30T23:55:54.176102+00:00",
+    "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 25 adventures/156 current and legacy tools; GitHub CI passed"
   }
 ]
