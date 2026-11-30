@@ -220,5 +220,14 @@
     "cloudflareVersion": "4739b9e3-41c4-4536-9319-982a16c8c974",
     "publishedAt": "2026-11-29T23:21:33.786514+00:00",
     "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 24 adventures/150 current and legacy tools; GitHub CI passed"
+  },
+  {
+    "dateJST": "2026-12-01",
+    "id": "bowling",
+    "title": "ビーバーのくすぐったいボウリング",
+    "treasure": "わらうボウリングピン",
+    "distribution": "family-unseen-stock",
+    "status": "validated",
+    "validation": "npm test: 30 passed; npm run build; mobile 25 menus/150 tool outcomes; 25 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved"
   }
 ]

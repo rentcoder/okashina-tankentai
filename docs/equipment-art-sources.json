@@ -168,5 +168,13 @@
     "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 agar / mold / scale / spatula / cutter / tray; flipbook first five row-major frames, sixth spare",
     "style": "Original cheerful pastel gouache with rounded ink outlines; summer grape purple, lemon yellow and aqua; no named artist imitation",
     "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images jelly"
+  },
+  "bowling": {
+    "outcomes": "exec-fc7dc42a-75c4-4a0d-81d2-ffbd9f6a4f6e.png",
+    "tool": "image_gen",
+    "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 ball / pins / ramp / mat / score / frame; flipbook first five row-major frames, sixth spare",
+    "style": "Original textured cut-paper collage and colored-pencil faces; autumn burnt orange, sage green and cream; no named artist imitation",
+    "icons": "exec-11f13843-cf77-4cfb-be61-6602d5c2815d.png",
+    "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images bowling"
   }
 }

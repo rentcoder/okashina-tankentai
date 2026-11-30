@@ -1,0 +1,16 @@
+{
+  "id": "bowling",
+  "generatedDateJST": "2026-12-01",
+  "tool": "image_gen",
+  "style": "Original textured cut-paper collage and colored-pencil faces; autumn burnt orange, sage green and cream; no named artist imitation",
+  "characters": "Brown beaver green waistcoat and two front teeth; black bob girl rust dress; brown curly boy cream sweater",
+  "scenes": "exec-e4b0bc90-53fe-4cdc-b4ca-f69785bb87d0.png",
+  "outcomes": "exec-fc7dc42a-75c4-4a0d-81d2-ffbd9f6a4f6e.png",
+  "flipbook": "exec-65125211-02c8-4a6f-bede-564039ed2bba.png",
+  "treasure": "exec-1e9435e1-2a36-4893-aad6-b62858ebe82a.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 ball / pins / ramp / mat / score / frame; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/bowling.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: bowling",
+  "prompts": "docs/story-art/bowling-prompts.json"
+}
