@@ -1,0 +1,16 @@
+{
+  "id": "planetarium",
+  "generatedDateJST": "2026-12-02",
+  "tool": "image_gen",
+  "style": "Original soft watercolor and expressive charcoal outlines; winter midnight blue, amber and lavender; no named artist imitation",
+  "characters": "Round brown owl in amber waistcoat; black bob girl lavender sweater; curly brown boy blue sweater",
+  "scenes": "exec-dc93ec26-9fdd-4f9f-afa0-525e7b1e313b.png",
+  "outcomes": "exec-689aaae5-6f44-4ac8-a6df-0587922f4465.png",
+  "flipbook": "exec-1918f25a-45b0-4bd5-8be7-dfa132c3aba3.png",
+  "treasure": "exec-3023d78a-5c2b-4c56-9e0f-6b0a572d6b31.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 projector / disc / cloth / curtain / chair / pointer; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/planetarium.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: planetarium",
+  "prompts": "docs/story-art/planetarium-prompts.json"
+}

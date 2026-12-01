@@ -176,5 +176,13 @@
     "style": "Original textured cut-paper collage and colored-pencil faces; autumn burnt orange, sage green and cream; no named artist imitation",
     "icons": "exec-11f13843-cf77-4cfb-be61-6602d5c2815d.png",
     "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images bowling"
+  },
+  "planetarium": {
+    "outcomes": "exec-689aaae5-6f44-4ac8-a6df-0587922f4465.png",
+    "tool": "image_gen",
+    "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 projector / disc / cloth / curtain / chair / pointer; flipbook first five row-major frames, sixth spare",
+    "style": "Original soft watercolor and expressive charcoal outlines; winter midnight blue, amber and lavender; no named artist imitation",
+    "icons": "exec-b14d1f89-0e0f-4e17-b61b-ad4cc6704e8e.png",
+    "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images planetarium"
   }
 }
