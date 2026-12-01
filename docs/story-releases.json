@@ -240,7 +240,11 @@
     "title": "フクロウのさかさまプラネタリウム",
     "treasure": "ねむる土星ライト",
     "distribution": "family-unseen-stock",
-    "status": "validated",
-    "validation": "npm test: 30 passed; npm run build; mobile 26 menus/156 tool outcomes; 26 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved"
+    "status": "published",
+    "validation": "npm test: 30 passed; npm run build; mobile 26 menus/156 tool outcomes; 26 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved",
+    "codeCommit": "aefc8c43bfc3a49ba34543a7feda3e80d3780a39",
+    "cloudflareVersion": "7d50c793-0bbf-4988-9312-24b8bbb18c5d",
+    "publishedAt": "2026-12-01T23:22:47.010285+00:00",
+    "liveVerification": "23 static files SHA-256 match dist with both plain and cache-busting URLs (21 new images, app.js, root HTML); live catalog 26 adventures/162 current and legacy tools; GitHub CI passed. Initial transient image 404s resolved before verification."
   }
 ]
