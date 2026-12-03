@@ -1,0 +1,16 @@
+{
+  "id": "cycle",
+  "generatedDateJST": "2026-12-03",
+  "tool": "image_gen",
+  "style": "Original lively flat gouache and thick soft pencil contours; spring mint, coral and butter yellow; no named artist imitation",
+  "characters": "Mint snail mechanic amber spiral shell coral cap; black bob girl yellow overalls; curly brown boy coral sweater; helmets when riding",
+  "scenes": "exec-41289b39-6d32-4c80-a57f-dbc48ab68104.png",
+  "outcomes": "exec-59012f94-1c80-480b-891f-b45f1b520931.png",
+  "flipbook": "exec-b8ad780f-ef49-428a-9d9f-ad450d50d22a.png",
+  "treasure": "exec-a96a1c52-b271-49a8-be1f-4f2e7e90293f.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 pump / spanner / patch / bell / helmet / basket; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/cycle.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: cycle",
+  "prompts": "docs/story-art/cycle-prompts.json"
+}

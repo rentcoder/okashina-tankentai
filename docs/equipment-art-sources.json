@@ -184,5 +184,13 @@
     "style": "Original soft watercolor and expressive charcoal outlines; winter midnight blue, amber and lavender; no named artist imitation",
     "icons": "exec-b14d1f89-0e0f-4e17-b61b-ad4cc6704e8e.png",
     "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images planetarium"
+  },
+  "cycle": {
+    "outcomes": "exec-59012f94-1c80-480b-891f-b45f1b520931.png",
+    "tool": "image_gen",
+    "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 pump / spanner / patch / bell / helmet / basket; flipbook first five row-major frames, sixth spare",
+    "style": "Original lively flat gouache and thick soft pencil contours; spring mint, coral and butter yellow; no named artist imitation",
+    "icons": "exec-5ec7d31f-308d-4243-948a-abf3f72d8782.png",
+    "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images cycle"
   }
 }
