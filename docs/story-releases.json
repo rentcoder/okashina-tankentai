@@ -266,7 +266,11 @@
     "title": "ナマケモノののんびり手品会",
     "treasure": "うさみみシルクハット",
     "distribution": "family-unseen-stock",
-    "status": "validated",
-    "validation": "npm test: 30 passed; npm run build; mobile 28 menus/168 tool outcomes; 28 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved"
+    "status": "published",
+    "validation": "npm test: 30 passed; npm run build; mobile 28 menus/168 tool outcomes; 28 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved",
+    "codeCommit": "db548c1417478239578bbb6616f32d65c9b6baf7",
+    "cloudflareVersion": "2103a86d-1e34-49a0-aa65-cacf471ea531",
+    "publishedAt": "2026-12-03T23:56:04.491333+00:00",
+    "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 28 adventures/174 current and legacy tools; GitHub CI passed"
   }
 ]
