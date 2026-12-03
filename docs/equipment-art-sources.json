@@ -192,5 +192,13 @@
     "style": "Original lively flat gouache and thick soft pencil contours; spring mint, coral and butter yellow; no named artist imitation",
     "icons": "exec-5ec7d31f-308d-4243-948a-abf3f72d8782.png",
     "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images cycle"
+  },
+  "magic": {
+    "outcomes": "exec-6bc1cc84-562c-4e9d-87bf-d159a2978d08.png",
+    "tool": "image_gen",
+    "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 wand / hat / rings / cards / silk / box; flipbook first five row-major frames, sixth spare",
+    "style": "Original playful torn-paper collage and crayon textures; summer turquoise, peach and lemon yellow; no named artist imitation",
+    "icons": "exec-2811b56a-cdf6-496a-b7c3-2342e0348816.png",
+    "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images magic"
   }
 }

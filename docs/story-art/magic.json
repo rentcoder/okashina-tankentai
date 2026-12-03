@@ -1,0 +1,16 @@
+{
+  "id": "magic",
+  "generatedDateJST": "2026-12-04",
+  "tool": "image_gen",
+  "style": "Original playful torn-paper collage and crayon textures; summer turquoise, peach and lemon yellow; no named artist imitation",
+  "characters": "Brown sloth turquoise cape yellow bow tie; black bob girl peach dress; curly brown boy lemon shirt; white rabbit pink ears",
+  "scenes": "exec-1625ebb3-3cce-4598-af21-15bc325d44a1.png",
+  "outcomes": "exec-6bc1cc84-562c-4e9d-87bf-d159a2978d08.png",
+  "flipbook": "exec-a0830513-28e1-4e57-8962-24f586e0c222.png",
+  "treasure": "exec-c6003386-e272-4438-83be-a301cd5d7a72.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 wand / hat / rings / cards / silk / box; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/magic.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: magic",
+  "prompts": "docs/story-art/magic-prompts.json"
+}
