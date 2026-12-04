@@ -52,9 +52,12 @@ try {
     assert.ok(await page.evaluate(() => scrollY > 0));
     await page.locator("[data-action=prepare]").click();
     const hero = page.locator(".adventure-card .story-scene img");
-    await hero.evaluate(img => img.decode());
+    await hero.evaluate((img) => img.decode());
     const bounds = await hero.boundingBox();
-    assert.ok(bounds.y >= -2 && bounds.y < 20, "adventure opens at its illustration");
+    assert.ok(
+      bounds.y >= -2 && bounds.y < 20,
+      "adventure opens at its illustration",
+    );
     await expect(hero).toHaveAttribute("src", sceneImage(place.id));
     assert.deepEqual(
       await page
@@ -75,8 +78,14 @@ try {
       await page.locator(`[data-action=book][data-id=m${i}]`).click();
       await page.locator("[data-action=entry]").click();
       await expect(page.locator(".diary-action").first()).toContainText(
-        item.action,
+        item.action.replace(/([一-龯々]+)《([^》]+)》/g, "$1$2"),
       );
+      const readings = [...item.action.matchAll(/[一-龯々]+《([^》]+)》/g)].map(
+        (m) => m[1],
+      );
+      await expect(
+        page.locator(".diary-action").first().locator("ruby rt"),
+      ).toHaveText(readings);
       await expect(page.locator("dialog .story-scene img")).toHaveAttribute(
         "src",
         sceneImage(place.id, "after", item.id),

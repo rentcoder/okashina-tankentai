@@ -200,5 +200,13 @@
     "style": "Original playful torn-paper collage and crayon textures; summer turquoise, peach and lemon yellow; no named artist imitation",
     "icons": "exec-2811b56a-cdf6-496a-b7c3-2342e0348816.png",
     "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images magic"
+  },
+  "paper": {
+    "outcomes": "exec-976e6258-6d03-4e2d-8e89-3f4da4c54994.png",
+    "tool": "image_gen",
+    "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 pulp / frame / felt / press / board / leaves; flipbook first five row-major frames, sixth spare",
+    "style": "Original soft watercolor and loose colored-pencil outlines; autumn terracotta, moss green and cream; no named artist imitation",
+    "icons": "exec-584d0cc8-04e6-479b-8ec4-ef1aeb91549a.png",
+    "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images paper"
   }
 }

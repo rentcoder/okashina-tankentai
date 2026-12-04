@@ -1,0 +1,16 @@
+{
+  "id": "paper",
+  "generatedDateJST": "2026-12-05",
+  "tool": "image_gen",
+  "style": "Original soft watercolor and loose colored-pencil outlines; autumn terracotta, moss green and cream; no named artist imitation",
+  "characters": "Brown otter cream muzzle moss apron; black bob girl rust sweater; curly brown boy cream shirt",
+  "scenes": "exec-e2b0a928-b404-48ee-9846-88bea899276e.png",
+  "outcomes": "exec-976e6258-6d03-4e2d-8e89-3f4da4c54994.png",
+  "flipbook": "exec-0df5a2b6-c25e-41ad-a451-11a65e96bf3e.png",
+  "treasure": "exec-7c9b507e-2fc0-44e2-831c-b3b65103ba67.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 pulp / frame / felt / press / board / leaves; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/paper.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: paper",
+  "prompts": "docs/story-art/paper-prompts.json"
+}
