@@ -292,7 +292,11 @@
     "title": "シロクマのくるくるスケート教室",
     "treasure": "しろくまスケート",
     "distribution": "family-unseen-stock",
-    "status": "validated",
-    "validation": "npm test: 30 passed; npm run build; mobile 30 menus/180 tool outcomes; 30 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified after icon background regeneration; family unseen stock and existing assignments preserved"
+    "status": "published",
+    "validation": "npm test: 30 passed; npm run build; mobile 30 menus/180 tool outcomes; 30 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified after icon background regeneration; family unseen stock and existing assignments preserved",
+    "codeCommit": "fa086475263b8dcf583a412bf58eb37a9ec7fd91",
+    "cloudflareVersion": "ce1da04e-9c45-4263-bcd0-584148517de8",
+    "publishedAt": "2026-12-05T23:20:25.741094+00:00",
+    "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 30 adventures/186 current and legacy tools; GitHub CI passed"
   }
 ]
