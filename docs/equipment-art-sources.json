@@ -208,5 +208,14 @@
     "style": "Original soft watercolor and loose colored-pencil outlines; autumn terracotta, moss green and cream; no named artist imitation",
     "icons": "exec-584d0cc8-04e6-479b-8ec4-ef1aeb91549a.png",
     "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images paper"
+  },
+  "skate": {
+    "outcomes": "exec-d34255dc-7419-494b-aa39-c9da70073930.png",
+    "tool": "image_gen",
+    "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 boots / aid / pads / cones / scraper / guards; flipbook first five row-major frames, sixth spare",
+    "style": "Original playful gouache and wax crayon; winter icy turquoise, coral and butter yellow; no named artist imitation",
+    "icons": "exec-d0373634-0bb2-40e1-b76f-61f6d3fbbb26.png",
+    "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images skate",
+    "iconCorrectionSource": "exec-ec563416-44e4-42e3-b460-6cf77acbb837.png"
   }
 }

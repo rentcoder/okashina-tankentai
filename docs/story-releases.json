@@ -285,5 +285,14 @@
     "cloudflareVersion": "c217346e-1399-487f-8ae7-b332845d794f",
     "publishedAt": "2026-12-04T23:18:04.762986+00:00",
     "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 29 adventures/180 current and legacy tools; GitHub CI passed"
+  },
+  {
+    "dateJST": "2026-12-06",
+    "id": "skate",
+    "title": "シロクマのくるくるスケート教室",
+    "treasure": "しろくまスケート",
+    "distribution": "family-unseen-stock",
+    "status": "validated",
+    "validation": "npm test: 30 passed; npm run build; mobile 30 menus/180 tool outcomes; 30 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified after icon background regeneration; family unseen stock and existing assignments preserved"
   }
 ]

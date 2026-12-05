@@ -1,0 +1,16 @@
+{
+  "id": "skate",
+  "generatedDateJST": "2026-12-06",
+  "tool": "image_gen",
+  "style": "Original playful gouache and wax crayon; winter icy turquoise, coral and butter yellow; no named artist imitation",
+  "characters": "White polar bear yellow vest; black bob girl coral jacket; curly brown boy teal jacket",
+  "scenes": "exec-0256d29f-f92e-4997-a6a7-fbf3614fb2ed.png",
+  "outcomes": "exec-d34255dc-7419-494b-aa39-c9da70073930.png",
+  "flipbook": "exec-cfd962ab-e778-45f8-9ef3-ae564817d28c.png",
+  "treasure": "exec-97ba8a8c-a6a8-47f0-9e82-d85e7fa25458.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 boots / aid / pads / cones / scraper / guards; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/skate.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: skate",
+  "prompts": "docs/story-art/skate-prompts.json"
+}
