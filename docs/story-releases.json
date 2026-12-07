@@ -305,8 +305,12 @@
     "title": "リスのぎゅうぎゅう弁当",
     "treasure": "リスみみのおべんとうばこ",
     "distribution": "family-unseen-stock",
-    "status": "validated",
+    "status": "published",
     "notes": "Resume the addition blocked by environment startup failure on 2026-12-07; no content had been created.",
-    "validation": "npm test: 30 passed; npm run build; mobile 31 menus/186 tool outcomes; 31 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved"
+    "validation": "npm test: 30 passed; npm run build; mobile 31 menus/186 tool outcomes; 31 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved",
+    "codeCommit": "16756cf74166e7eb6beb595d4eeac71af454da76",
+    "cloudflareVersion": "bbee5a63-419f-4510-9d2c-d02ecde8778f",
+    "publishedAt": "2026-12-07T17:46:33.770953+00:00",
+    "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 31 adventures/192 current and legacy tools; GitHub CI passed"
   }
 ]
