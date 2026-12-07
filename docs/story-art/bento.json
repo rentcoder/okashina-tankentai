@@ -1,0 +1,16 @@
+{
+  "id": "bento",
+  "generatedDateJST": "2026-12-08",
+  "tool": "image_gen",
+  "style": "Original cut-paper collage with pastel pencil details; spring mint, peach and warm ochre; no named artist imitation",
+  "characters": "Russet squirrel large curled tail mint apron; black bob girl peach blouse; curly brown boy pale yellow shirt",
+  "scenes": "exec-f0d18095-4fcb-4d21-b3fc-d69bfd6ae107.png",
+  "outcomes": "exec-a87aa088-1109-41d6-b4eb-69c0b7fb6f24.png",
+  "flipbook": "exec-7b00b09b-bfa2-45c5-95bd-aed175f3ddd1.png",
+  "treasure": "exec-698f4d20-2687-4e7a-9b8a-e884b83cf098.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 paddle / mold / punch / cups / picks / box; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/bento.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: bento",
+  "prompts": "docs/story-art/bento-prompts.json"
+}

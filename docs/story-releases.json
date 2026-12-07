@@ -298,5 +298,15 @@
     "cloudflareVersion": "ce1da04e-9c45-4263-bcd0-584148517de8",
     "publishedAt": "2026-12-05T23:20:25.741094+00:00",
     "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 30 adventures/186 current and legacy tools; GitHub CI passed"
+  },
+  {
+    "dateJST": "2026-12-08",
+    "id": "bento",
+    "title": "リスのぎゅうぎゅう弁当",
+    "treasure": "リスみみのおべんとうばこ",
+    "distribution": "family-unseen-stock",
+    "status": "validated",
+    "notes": "Resume the addition blocked by environment startup failure on 2026-12-07; no content had been created.",
+    "validation": "npm test: 30 passed; npm run build; mobile 31 menus/186 tool outcomes; 31 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved"
   }
 ]

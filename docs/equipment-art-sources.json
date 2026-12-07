@@ -217,5 +217,13 @@
     "icons": "exec-d0373634-0bb2-40e1-b76f-61f6d3fbbb26.png",
     "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images skate",
     "iconCorrectionSource": "exec-ec563416-44e4-42e3-b460-6cf77acbb837.png"
+  },
+  "bento": {
+    "outcomes": "exec-a87aa088-1109-41d6-b4eb-69c0b7fb6f24.png",
+    "tool": "image_gen",
+    "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 paddle / mold / punch / cups / picks / box; flipbook first five row-major frames, sixth spare",
+    "style": "Original cut-paper collage with pastel pencil details; spring mint, peach and warm ochre; no named artist imitation",
+    "icons": "exec-4ef45bd2-c25a-4342-bc3b-7e03488e9894.png",
+    "reproduction": "node scripts/prepare-equipment-art.mjs /workspace/generated_images bento"
   }
 }
