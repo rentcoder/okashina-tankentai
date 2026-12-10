@@ -319,7 +319,11 @@
     "title": "パンダのふわっと卓球",
     "treasure": "パンダラケット",
     "distribution": "family-unseen-stock",
-    "status": "validated",
-    "validation": "npm test: 30 passed; npm run build; mobile 32 menus/192 tool outcomes; 32 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved"
+    "status": "published",
+    "validation": "npm test: 30 passed; npm run build; mobile 32 menus/192 tool outcomes; 32 flipbooks autoplay, two loops, final 3s, stop/close/retry/reduced motion; 21 new assets visually inspected and alpha verified; family unseen stock and existing assignments preserved",
+    "codeCommit": "7aa67b1df3c1f977130a43f8aea68dea4f0a3513",
+    "cloudflareVersion": "e245c1b2-3d73-48db-8b47-c9f542b86e46",
+    "publishedAt": "2026-12-10T23:52:23.568546+00:00",
+    "liveVerification": "23 static files SHA-256 match dist (21 new images, app.js, root HTML); live catalog 32 adventures/198 current and legacy tools; GitHub CI passed"
   }
 ]
