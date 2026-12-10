@@ -1,0 +1,16 @@
+{
+  "id": "pingpong",
+  "generatedDateJST": "2026-12-11",
+  "tool": "image_gen",
+  "style": "Original soft watercolor and lively charcoal pencil; summer bamboo green, apricot and sky blue; no named artist imitation",
+  "characters": "Panda apricot sports vest; black bob girl sky-blue shirt; curly brown boy pale yellow shirt",
+  "scenes": "exec-64b76f94-b4e9-4b16-96db-43cf544ba53a.png",
+  "outcomes": "exec-610236c3-837e-4fe6-9c32-efa9ded8da1b.png",
+  "flipbook": "exec-b992e621-5eff-41ae-aaca-96369b19510d.png",
+  "treasure": "exec-b75b9e50-646e-473d-ae15-813967c4a0ae.png",
+  "layout": "Scenes 2x2 before / after / unused treasure / host; outcomes and icons 3x2 paddle / balls / net / table / tube / case; flipbook first five row-major frames, sixth spare",
+  "reproduction": "node scripts/prepare-story-art.mjs docs/story-art/pingpong.json /workspace/generated_images",
+  "processing": "Equal grid crop 2px inset; scenes768, host384, outcomes512, flipbook512 WebP88; treasure trim, contained352 plus16px transparent padding WebP90",
+  "equipmentSources": "docs/equipment-art-sources.json: pingpong",
+  "prompts": "docs/story-art/pingpong-prompts.json"
+}

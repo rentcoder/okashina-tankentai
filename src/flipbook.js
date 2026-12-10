@@ -1,6 +1,7 @@
 import { placeIds } from "./art.js";
 // Milliseconds per frame; the reveal and final tableau have room to breathe.
 export const timings = {
+  pingpong: [800, 500, 500, 700, 3000],
   bento: [800, 500, 500, 700, 3000],
   skate: [800, 500, 500, 700, 3000],
   paper: [800, 500, 500, 700, 3000],
